@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,650;1,400;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Syne:wght@600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Syne", "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", "Lora", Georgia, serif;
+  --font-script: "Dancing Script", cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom high-fidelity Coffee Eco tokens to match screenshot perfectly */
+  --color-coffee-deep: #1E100A;      /* Rich dark espresso / cocoa brown for header, footer & main text */
+  --color-coffee-espresso: #2A170F;  /* Medium espresso brown */
+  --color-coffee-caramel: #A37854;   /* Warm tan/caramel accent for buttons & accents */
+  --color-coffee-beige: #E6DFD5;     /* Slanted block background - soft sandy cocoa beige */
+  --color-coffee-tan: #EAE2D5;       /* Warm tan backdrop */
+  --color-coffee-cream: #FAF6F0;     /* Cream white background for cards & text containers */
+  --color-coffee-blue: #E1EAEB;      /* Organic cup soft blue-grey */
+  --color-coffee-highlight: #D8B589; /* Bright golden creamy foam color */
+
+  /* Fallback and legacy theme variable mappings for subcomponents */
+  --color-coal-dark: #1E100A;
+  --color-fire-red: #A37854;
+  --color-fire-dark: #D8B589;
+  --color-yeast-cream: #EAE2D5;
+}
+
+@layer base {
+  body {
+    @apply bg-coffee-tan text-coffee-deep font-sans antialiased selection:bg-coffee-caramel/20 selection:text-coffee-deep;
+  }
+}
+
+/* Custom scrollbar matching professional studio layout */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(140, 126, 108, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(26, 26, 26, 0.4);
+}
